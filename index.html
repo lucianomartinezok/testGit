@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu Primer Viaje al Desarrollo Web: Git, GitHub, Cursor y Vercel</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Principal -->
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <i class="fas fa-rocket"></i>
+                    Tu Primer Viaje al Desarrollo Web
+                </h1>
+                <p class="hero-subtitle">Git, GitHub, Cursor y Vercel</p>
+                <p class="hero-description">
+                    Una guía completa y metodológica para principiantes que quieren dominar las herramientas esenciales del desarrollo web moderno.
+                </p>
+                <div class="hero-badges">
+                    <span class="badge">Para Principiantes</span>
+                    <span class="badge">Guía Paso a Paso</span>
+                    <span class="badge">100% Práctico</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navegación -->
+    <nav class="nav">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="#fundamentos" class="nav-link">Fundamentos</a></li>
+                <li><a href="#github" class="nav-link">GitHub</a></li>
+                <li><a href="#cursor" class="nav-link">Cursor</a></li>
+                <li><a href="#vercel" class="nav-link">Vercel</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Sección 1: Fundamentos -->
+    <section id="fundamentos" class="section">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-lightbulb"></i>
+                Fundamentos de la Colaboración y el Control de Versiones
+            </h2>
+            
+            <div class="cards-grid">
+                <!-- Git Card -->
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fab fa-git-alt"></i>
+                    </div>
+                    <h3 class="card-title">¿Qué es Git?</h3>
+                    <p class="card-description">
+                        <strong>Sistema de Control de Versiones Distribuido</strong> que te permite rastrear cambios en tu código a lo largo del tiempo.
+                    </p>
+                    <div class="analogy">
+                        <i class="fas fa-clock"></i>
+                        <strong>Analogía:</strong> "La máquina del tiempo para tu código"
+                    </div>
+                    <ul class="card-features">
+                        <li><i class="fas fa-check"></i> Guarda versiones de tu código</li>
+                        <li><i class="fas fa-check"></i> Permite trabajar en equipo</li>
+                        <li><i class="fas fa-check"></i> Deshace cambios fácilmente</li>
+                        <li><i class="fas fa-check"></i> Funciona sin internet</li>
+                    </ul>
+                </div>
+
+                <!-- GitHub Card -->
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fab fa-github"></i>
+                    </div>
+                    <h3 class="card-title">¿Qué es GitHub?</h3>
+                    <p class="card-description">
+                        <strong>Plataforma de hosting</strong> para repositorios Git que facilita la colaboración y el trabajo en equipo.
+                    </p>
+                    <div class="analogy">
+                        <i class="fas fa-cloud"></i>
+                        <strong>Metáfora:</strong> "La red social y nube para tus proyectos"
+                    </div>
+                    <ul class="card-features">
+                        <li><i class="fas fa-check"></i> Almacena tu código en la nube</li>
+                        <li><i class="fas fa-check"></i> Facilita la colaboración</li>
+                        <li><i class="fas fa-check"></i> Muestra el historial de cambios</li>
+                        <li><i class="fas fa-check"></i> Permite reportar errores</li>
+                    </ul>
+                </div>
+
+                <!-- GitHub Desktop Card -->
+                <div class="card">
+                    <div class="card-icon">
+                        <i class="fas fa-desktop"></i>
+                    </div>
+                    <h3 class="card-title">¿Qué es GitHub Desktop?</h3>
+                    <p class="card-description">
+                        <strong>Interfaz gráfica amigable</strong> que simplifica el uso de Git para principiantes, sin necesidad de comandos complejos.
+                    </p>
+                    <div class="analogy">
+                        <i class="fas fa-mouse-pointer"></i>
+                        <strong>Para novatos:</strong> "Git sin comandos de terminal"
+                    </div>
+                    <ul class="card-features">
+                        <li><i class="fas fa-check"></i> Interfaz visual intuitiva</li>
+                        <li><i class="fas fa-check"></i> Sin comandos de terminal</li>
+                        <li><i class="fas fa-check"></i> Perfecto para principiantes</li>
+                        <li><i class="fas fa-check"></i> Sincronización automática</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 2: Flujo de Trabajo en GitHub -->
+    <section id="github" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-workflow"></i>
+                Flujo de Trabajo en GitHub - Guía Práctica
+            </h2>
+
+            <div class="workflow-container">
+                <!-- Publicar Repositorio -->
+                <div class="workflow-section">
+                    <h3 class="workflow-title">
+                        <i class="fas fa-upload"></i>
+                        Cómo Publicar un Repositorio (Paso a Paso)
+                    </h3>
+                    
+                    <div class="steps-container">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Crear un nuevo repositorio</h4>
+                                <p>Ve a GitHub.com, haz clic en "New repository" y completa los datos básicos (nombre, descripción, visibilidad).</p>
+                                <div class="step-tip">
+                                    <i class="fas fa-lightbulb"></i>
+                                    <strong>Tip:</strong> Marca "Add a README file" para empezar con un archivo de documentación.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Clonar/Descargar el repositorio</h4>
+                                <p>Usa GitHub Desktop para clonar el repositorio a tu computadora local.</p>
+                                <div class="step-tip">
+                                    <i class="fas fa-lightbulb"></i>
+                                    <strong>Opción fácil:</strong> En GitHub Desktop, clic en "Clone a repository" y selecciona tu repositorio.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Hacer commits (guardar cambios)</h4>
+                                <p>Después de modificar archivos, usa GitHub Desktop para hacer commit de tus cambios con un mensaje descriptivo.</p>
+                                <div class="step-tip">
+                                    <i class="fas fa-lightbulb"></i>
+                                    <strong>Buenas prácticas:</strong> Mensajes claros como "Agregar página de inicio" o "Corregir error en formulario".
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="step">
+                            <div class="step-number">4</div>
+                            <div class="step-content">
+                                <h4>Hacer push (subir cambios)</h4>
+                                <p>Envía tus commits locales a GitHub para que estén disponibles en la nube.</p>
+                                <div class="step-tip">
+                                    <i class="fas fa-lightbulb"></i>
+                                    <strong>Automático:</strong> GitHub Desktop hace push automáticamente después de cada commit.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Compartir Repositorio -->
+                <div class="workflow-section">
+                    <h3 class="workflow-title">
+                        <i class="fas fa-share-alt"></i>
+                        Cómo Compartir un Repositorio
+                    </h3>
+                    
+                    <div class="share-methods">
+                        <div class="share-method">
+                            <div class="share-icon">
+                                <i class="fas fa-link"></i>
+                            </div>
+                            <h4>Compartir URL</h4>
+                            <p>Copia la URL del repositorio desde la barra de direcciones de GitHub y compártela con quien quieras.</p>
+                        </div>
+                        
+                        <div class="share-method">
+                            <div class="share-icon">
+                                <i class="fas fa-user-plus"></i>
+                            </div>
+                            <h4>Invitar Colaboradores</h4>
+                            <p>Ve a Settings > Collaborators y agrega usuarios por email o nombre de usuario para que puedan editar el código.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 3: Cursor -->
+    <section id="cursor" class="section">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-robot"></i>
+                Potenciando el Desarrollo con IA
+            </h2>
+
+            <div class="cursor-intro">
+                <div class="cursor-hero">
+                    <div class="cursor-icon-large">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <div class="cursor-content">
+                        <h3 class="cursor-title">¿Qué es Cursor?</h3>
+                        <p class="cursor-description">
+                            <strong>Editor de código asistido por IA</strong> que revoluciona la forma de programar, ofreciendo sugerencias inteligentes, generación automática de código y asistencia contextual.
+                        </p>
+                        <div class="cursor-analogy">
+                            <i class="fas fa-magic"></i>
+                            <strong>Tu Agente de IA personal:</strong> "Como tener un programador senior siempre disponible"
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cursor-capabilities">
+                    <h4 class="capabilities-title">¿Qué puede hacer Cursor?</h4>
+                    <div class="capabilities-grid">
+                        <div class="capability">
+                            <i class="fas fa-code"></i>
+                            <h5>Generar Código</h5>
+                            <p>Escribe código completo basado en descripciones en lenguaje natural</p>
+                        </div>
+                        <div class="capability">
+                            <i class="fas fa-search"></i>
+                            <h5>Explicar Código</h5>
+                            <p>Analiza y explica código existente de forma clara y detallada</p>
+                        </div>
+                        <div class="capability">
+                            <i class="fas fa-edit"></i>
+                            <h5>Editar con Prompts</h5>
+                            <p>Modifica código usando instrucciones simples en español</p>
+                        </div>
+                        <div class="capability">
+                            <i class="fas fa-search-plus"></i>
+                            <h5>Buscar en Base de Código</h5>
+                            <p>Encuentra funciones, variables y patrones en proyectos grandes</p>
+                        </div>
+                        <div class="capability">
+                            <i class="fas fa-bug"></i>
+                            <h5>Debugging Inteligente</h5>
+                            <p>Identifica y sugiere soluciones para errores comunes</p>
+                        </div>
+                        <div class="capability">
+                            <i class="fas fa-refresh"></i>
+                            <h5>Refactoring Automático</h5>
+                            <p>Mejora la estructura y calidad del código existente</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección 4: Vercel -->
+    <section id="vercel" class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">
+                <i class="fas fa-globe"></i>
+                Despliegue y Visibilidad Pública con Vercel
+            </h2>
+
+            <div class="vercel-intro">
+                <div class="vercel-hero">
+                    <div class="vercel-icon-large">
+                        <i class="fab fa-vercel"></i>
+                    </div>
+                    <div class="vercel-content">
+                        <h3 class="vercel-title">¿Qué es Vercel?</h3>
+                        <p class="vercel-description">
+                            <strong>Plataforma de hosting y despliegue</strong> especializada en proyectos web frontend que se integra perfectamente con Git y GitHub para un despliegue automático.
+                        </p>
+                        <div class="vercel-benefits">
+                            <div class="benefit">
+                                <i class="fas fa-bolt"></i>
+                                <span>Despliegue instantáneo</span>
+                            </div>
+                            <div class="benefit">
+                                <i class="fas fa-sync"></i>
+                                <span>Sincronización automática</span>
+                            </div>
+                            <div class="benefit">
+                                <i class="fas fa-mobile-alt"></i>
+                                <span>Optimización móvil</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Guía Metodológica Vercel -->
+                <div class="vercel-guide">
+                    <h3 class="guide-title">
+                        <i class="fas fa-map"></i>
+                        Guía Metodológica: Cómo Tener un Link Público en Vercel
+                    </h3>
+                    
+                    <div class="prerequisites">
+                        <h4 class="prerequisites-title">
+                            <i class="fas fa-clipboard-check"></i>
+                            Requisito Previo
+                        </h4>
+                        <p>Tener tu proyecto en un repositorio de GitHub (sigue los pasos de la sección anterior).</p>
+                    </div>
+
+                    <div class="vercel-steps">
+                        <div class="vercel-step">
+                            <div class="vercel-step-number">1</div>
+                            <div class="vercel-step-content">
+                                <h4>Crear cuenta en Vercel</h4>
+                                <p>Ve a <a href="https://vercel.com" target="_blank" rel="noopener">vercel.com</a> y regístrate usando tu cuenta de GitHub para una integración perfecta.</p>
+                                <div class="step-note">
+                                    <i class="fas fa-info-circle"></i>
+                                    <strong>Recomendación:</strong> Usa "Sign up with GitHub" para conectar ambas cuentas automáticamente.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="vercel-step">
+                            <div class="vercel-step-number">2</div>
+                            <div class="vercel-step-content">
+                                <h4>Enlazar Vercel con GitHub</h4>
+                                <p>Autoriza a Vercel para acceder a tus repositorios de GitHub. Esto permite el despliegue automático.</p>
+                                <div class="step-note">
+                                    <i class="fas fa-shield-alt"></i>
+                                    <strong>Seguridad:</strong> Solo Vercel tendrá acceso a los repositorios que elijas desplegar.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="vercel-step">
+                            <div class="vercel-step-number">3</div>
+                            <div class="vercel-step-content">
+                                <h4>Importar proyecto desde GitHub</h4>
+                                <p>En el dashboard de Vercel, haz clic en "New Project" y selecciona tu repositorio de GitHub.</p>
+                                <div class="step-note">
+                                    <i class="fas fa-cog"></i>
+                                    <strong>Configuración:</strong> Vercel detecta automáticamente el tipo de proyecto (HTML, React, etc.).
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="vercel-step">
+                            <div class="vercel-step-number">4</div>
+                            <div class="vercel-step-content">
+                                <h4>Proceso de despliegue automático</h4>
+                                <p>Vercel construye y despliega tu proyecto automáticamente. Solo necesitas hacer clic en "Deploy".</p>
+                                <div class="step-note">
+                                    <i class="fas fa-clock"></i>
+                                    <strong>Tiempo:</strong> El primer despliegue puede tomar 1-2 minutos.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="vercel-step">
+                            <div class="vercel-step-number">5</div>
+                            <div class="vercel-step-content">
+                                <h4>¡Obtener tu enlace público!</h4>
+                                <p>Una vez completado, recibirás un enlace único (ej: tu-proyecto.vercel.app) que puedes compartir con el mundo.</p>
+                                <div class="step-note">
+                                    <i class="fas fa-link"></i>
+                                    <strong>Resultado:</strong> Tu sitio web estará disponible 24/7 en internet.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="vercel-benefits-final">
+                        <h4 class="benefits-title">Beneficios del Despliegue Automático</h4>
+                        <div class="benefits-grid">
+                            <div class="benefit-item">
+                                <i class="fas fa-sync-alt"></i>
+                                <h5>Actualización Automática</h5>
+                                <p>Cada vez que hagas push a GitHub, Vercel actualiza tu sitio automáticamente</p>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-chart-line"></i>
+                                <h5>Analytics Incluidos</h5>
+                                <p>Métricas de visitantes y rendimiento sin configuración adicional</p>
+                            </div>
+                            <div class="benefit-item">
+                                <i class="fas fa-mobile-alt"></i>
+                                <h5>Optimización Móvil</h5>
+                                <p>Tu sitio se ve perfecto en todos los dispositivos automáticamente</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>¡Felicidades!</h4>
+                    <p>Ahora tienes todas las herramientas necesarias para comenzar tu viaje en el desarrollo web moderno.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Próximos Pasos</h4>
+                    <ul>
+                        <li>Practica con proyectos pequeños</li>
+                        <li>Explora las capacidades de Cursor</li>
+                        <li>Comparte tus proyectos con la comunidad</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Recursos Útiles</h4>
+                    <ul>
+                        <li><a href="https://github.com" target="_blank" rel="noopener">GitHub</a></li>
+                        <li><a href="https://vercel.com" target="_blank" rel="noopener">Vercel</a></li>
+                        <li><a href="https://cursor.sh" target="_blank" rel="noopener">Cursor</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Guía de Desarrollo Web. Hecho con ❤️ para principiantes.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
